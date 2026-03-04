@@ -1,0 +1,14 @@
+/Users/jakeo/Documents/loops/obj/Debug/net10.0/loops.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jakeo/Documents/loops/obj/Debug/net10.0/loops.AssemblyInfoInputs.cache
+/Users/jakeo/Documents/loops/obj/Debug/net10.0/loops.AssemblyInfo.cs
+/Users/jakeo/Documents/loops/obj/Debug/net10.0/loops.csproj.CoreCompileInputs.cache
+/Users/jakeo/Documents/loops/bin/Debug/net10.0/loops
+/Users/jakeo/Documents/loops/bin/Debug/net10.0/loops.deps.json
+/Users/jakeo/Documents/loops/bin/Debug/net10.0/loops.runtimeconfig.json
+/Users/jakeo/Documents/loops/bin/Debug/net10.0/loops.dll
+/Users/jakeo/Documents/loops/bin/Debug/net10.0/loops.pdb
+/Users/jakeo/Documents/loops/obj/Debug/net10.0/loops.dll
+/Users/jakeo/Documents/loops/obj/Debug/net10.0/refint/loops.dll
+/Users/jakeo/Documents/loops/obj/Debug/net10.0/loops.pdb
+/Users/jakeo/Documents/loops/obj/Debug/net10.0/loops.genruntimeconfig.cache
+/Users/jakeo/Documents/loops/obj/Debug/net10.0/ref/loops.dll
